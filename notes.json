@@ -10,8 +10,14 @@
     {
       "area": "docs",
       "checked_at": "2026-11-26",
-      "result": "README missing npm test; PR opened (basics-readme-test-script)",
+      "result": "README npm test fix merged as #85",
       "follow_up": null
+    },
+    {
+      "area": "dependencies",
+      "checked_at": "2026-12-24",
+      "result": "npm audit fix PR opened (eng-audit-fix-2026-12-24); only Electron major advisory remains",
+      "follow_up": "Electron major and CI Node 22 need maintainer decision"
     }
   ],
   "completed_actions": [],
