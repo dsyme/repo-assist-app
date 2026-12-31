@@ -2,9 +2,10 @@ import { app, BrowserWindow, ipcMain, Menu, shell, dialog } from 'electron'
 import path from 'path'
 import fs from 'fs'
 import os from 'os'
-import { execSync, spawn, execFileSync } from 'child_process'
+import { spawn, execFileSync } from 'child_process'
 import { GhBridge, isIgnoredIssueTitle } from './gh-bridge'
 import { LocalState } from './local-state'
+import { escapeCmdArg } from './cmd-escape'
 import type { PTALItem } from '../shared/types'
 
 // Logging helper — writes to stdout so it shows up in the terminal for `npm run dev`
@@ -68,7 +69,7 @@ function isWSL(): boolean {
 function openExternalURL(url: string): void {
   if (isWSL()) {
     try {
-      execSync(`cmd.exe /c start "" "${url.replace(/&/g, '^&')}"`, { stdio: 'ignore' })
+      execFileSync('cmd.exe', ['/c', 'start', '', escapeCmdArg(new URL(url).href)], { stdio: 'ignore' })
       return
     } catch { /* fall through */ }
   }
