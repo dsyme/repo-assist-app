@@ -8,16 +8,22 @@
   "fixes": [],
   "checks": [
     {
-      "area": "docs",
-      "checked_at": "2026-11-26",
-      "result": "README npm test fix merged as #85",
-      "follow_up": null
-    },
-    {
       "area": "dependencies",
       "checked_at": "2026-12-24",
       "result": "npm audit fix PR opened (eng-audit-fix-2026-12-24); only Electron major advisory remains",
       "follow_up": "Electron major and CI Node 22 need maintainer decision"
+    },
+    {
+      "area": "docs",
+      "checked_at": "2026-12-31",
+      "result": "Draft PR for wrong repo URLs (docs-clone-url-2026-12-31)",
+      "follow_up": null
+    },
+    {
+      "area": "code",
+      "checked_at": "2026-12-31",
+      "result": "Draft PR hardening WSL URL opening (improve-wsl-open-url-2026-12-31)",
+      "follow_up": "Needs maintainer WSL smoke test"
     }
   ],
   "completed_actions": [],
