@@ -30,7 +30,7 @@ Then launch:
 cd ~/repo-assist-app && npm run dev
 ```
 
-You may need to temporaily enable scripts
+You may need to temporarily enable scripts
 
 ## Prerequisites
 
@@ -65,8 +65,8 @@ No additional system dependencies are needed. Ensure `git`, `node`, and `gh` are
 ### Linux / macOS / WSL2
 
 ```bash
-git clone https://github.com/dsyme/repo-assist.git
-cd repo-assist
+git clone https://github.com/dsyme/repo-assist-app.git
+cd repo-assist-app
 npm install
 npm run dev
 ```
@@ -74,8 +74,8 @@ npm run dev
 ### Windows (PowerShell)
 
 ```powershell
-git clone https://github.com/dsyme/repo-assist.git
-cd repo-assist
+git clone https://github.com/dsyme/repo-assist-app.git
+cd repo-assist-app
 npm install
 npm run dev
 ```
