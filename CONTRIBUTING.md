@@ -37,5 +37,5 @@ npm run build
 ```
 
 [AGENTS.md]: AGENTS.md
-[GitHub issues]: https://github.com/dsyme/repo-assist/issues
+[GitHub issues]: https://github.com/dsyme/repo-assist-app/issues
 [Repo Assist automation]: https://github.com/githubnext/agentics/blob/main/docs/repo-assist.md
